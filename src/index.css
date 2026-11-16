@@ -1,9 +1,9 @@
 @import './styles/variables.css';
 
 /* Global Resets or Utils */
-/* Global Main Padding for fixed header (skip for Home which handles its own hero) */
 main {
-  padding-top: 100px;
+  margin: 0;
+  padding: 0;
 }
 
 .container {

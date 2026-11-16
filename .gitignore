@@ -1,3 +1,10 @@
+# Environment files
+.env
+.env*.local
+
+# Scratch and intermediate scripts
+scratch/
+
 # Logs
 logs
 *.log
