@@ -2,14 +2,14 @@ import React, { useMemo } from 'react';
 import ServiceLayout from '../components/ServiceLayout';
 import SEOHead from '../components/SEOHead';
 import { pageSEO, marketingServiceSchema, createBreadcrumbSchema } from '../seo/seoData';
-import mktSocialD from '../assets/Services/Marketing/Social Media.png';
-import mktSocialM from '../assets/Services/Marketing/social media mobile.jpeg';
-import mktAdsD from '../assets/Services/Marketing/Google and Meta Ads D.jpeg';
-import mktAdsM from '../assets/Services/Marketing/Google and Meta Ads M.jpeg';
-import mktCampaignD from '../assets/Services/Marketing/advertisement campaign d.jpeg';
-import mktCampaignM from '../assets/Services/Marketing/advertisement campaign m.jpeg';
-import mktEditingD from '../assets/Services/Marketing/Editing desktop.jpeg';
-import mktEditingM from '../assets/Services/Marketing/Editing mobile.jpeg';
+import mktSocialD from '../assets/Services/Marketing/Social Media.webp';
+import mktSocialM from '../assets/Services/Marketing/social media mobile.webp';
+import mktAdsD from '../assets/Services/Marketing/Google and Meta Ads D.webp';
+import mktAdsM from '../assets/Services/Marketing/Google and Meta Ads M.webp';
+import mktCampaignD from '../assets/Services/Marketing/advertisement campaign d.webp';
+import mktCampaignM from '../assets/Services/Marketing/advertisement campaign m.webp';
+import mktEditingD from '../assets/Services/Marketing/Editing desktop.webp';
+import mktEditingM from '../assets/Services/Marketing/Editing mobile.webp';
 
 const marketingTabs = [
     {

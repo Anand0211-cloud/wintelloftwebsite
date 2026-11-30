@@ -2,12 +2,12 @@ import React, { useMemo } from 'react';
 import ServiceLayout from '../components/ServiceLayout';
 import SEOHead from '../components/SEOHead';
 import { pageSEO, itServiceSchema, createBreadcrumbSchema } from '../seo/seoData';
-import itECCD from '../assets/Services/IT/E commerce D.jpeg';
-import itECCM from '../assets/Services/IT/E commerce M.jpeg';
-import itChatbotD from '../assets/Services/IT/AI Chatbot D.jpeg';
-import itChatbotM from '../assets/Services/IT/AI Chatbot M.jpeg';
-import itAutoD from '../assets/Services/IT/Automation Solution D.jpeg';
-import itAutoM from '../assets/Services/IT/Automation Solution M.jpeg';
+import itECCD from '../assets/Services/IT/E commerce D.webp';
+import itECCM from '../assets/Services/IT/E commerce M.webp';
+import itChatbotD from '../assets/Services/IT/AI Chatbot D.webp';
+import itChatbotM from '../assets/Services/IT/AI Chatbot M.webp';
+import itAutoD from '../assets/Services/IT/Automation Solution D.webp';
+import itAutoM from '../assets/Services/IT/Automation Solution M.webp';
 
 const itTabs = [
     {

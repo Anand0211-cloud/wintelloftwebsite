@@ -6,68 +6,82 @@ import SEOHead from '../components/SEOHead';
 import { pageSEO, createBreadcrumbSchema } from '../seo/seoData';
 
 // Import IT Project Images
-import imgEcoNeoShield from '../assets/Images_websites/ECO_NEO_Shield.png';
-import imgEeaUlm from '../assets/Images_websites/EEA_ULM.png';
-import imgFyrSport from '../assets/Images_websites/FYR_Sport.png';
-import imgFrontier from '../assets/Images_websites/Frontier_Immigeration.png';
-import imgHairDao from '../assets/Images_websites/HairDao.png';
-import imgItdcPunjab from '../assets/Images_websites/ITDC_Punjab.png';
-import imgJkhanFirm from '../assets/Images_websites/Jkhan_Firm.png';
-import imgKasimArts from '../assets/Images_websites/Kasim_Arts.png';
-import imgLevel59 from '../assets/Images_websites/Level_59.png';
-import imgMassNutrition from '../assets/Images_websites/Mass_Nutrition.png';
-import imgOldWalls from '../assets/Images_websites/Old_Walls.png';
-import imgSakaIndia from '../assets/Images_websites/Saka_India.png';
-import imgSliceNSpice from '../assets/Images_websites/Slice_N_Spice_Pizza.png';
-import imgSolar from '../assets/Images_websites/Solar.png';
-import imgSolarstadtUlm from '../assets/Images_websites/Solarstadt_Ulm.png';
-import imgSonnaExxport from '../assets/Images_websites/Sonna_Exxport.png';
-import imgTheAdAuto from '../assets/Images_websites/The_AD_Auto.png';
-import imgUlmer from '../assets/Images_websites/Ulmer.png';
+import imgEcoNeoShield from '../assets/Images_websites/ECO_NEO_Shield.webp';
+import imgEeaUlm from '../assets/Images_websites/EEA_ULM.webp';
+import imgFyrSport from '../assets/Images_websites/FYR_Sport.webp';
+import imgFrontier from '../assets/Images_websites/Frontier_Immigeration.webp';
+import imgHairDao from '../assets/Images_websites/HairDao.webp';
+import imgItdcPunjab from '../assets/Images_websites/ITDC_Punjab.webp';
+import imgJkhanFirm from '../assets/Images_websites/Jkhan_Firm.webp';
+import imgKasimArts from '../assets/Images_websites/Kasim_Arts.webp';
+import imgLevel59 from '../assets/Images_websites/Level_59.webp';
+import imgMassNutrition from '../assets/Images_websites/Mass_Nutrition.webp';
+import imgOldWalls from '../assets/Images_websites/Old_Walls.webp';
+import imgSakaIndia from '../assets/Images_websites/Saka_India.webp';
+import imgSliceNSpice from '../assets/Images_websites/Slice_N_Spice_Pizza.webp';
+import imgSolar from '../assets/Images_websites/Solar.webp';
+import imgSolarstadtUlm from '../assets/Images_websites/Solarstadt_Ulm.webp';
+import imgSonnaExxport from '../assets/Images_websites/Sonna_Exxport.webp';
+import imgTheAdAuto from '../assets/Images_websites/The_AD_Auto.webp';
+import imgUlmer from '../assets/Images_websites/Ulmer.webp';
+import imgPBR from '../assets/Images_websites/PBR.webp';
+import imgAKV from '../assets/Images_websites/AKV.webp';
+import imgVeneziaPizza from '../assets/Images_websites/Venezia_Pizza.webp';
+import imgLochaber from '../assets/Images_websites/Lochaber.webp';
+import imgSGMEA from '../assets/Images_websites/SGMEA.webp';
+import imgKVS from '../assets/Images_websites/KVS.webp';
+import imgLehnerHaus from '../assets/Images_websites/Lehner_Haus.webp';
 
 // Import Marketing Images
-import imgAGI from '../assets/Marketing_images/AGI.jpg';
-import imgEastwood2 from '../assets/Marketing_images/Eastwood 2.jpg';
-import imgEastwood from '../assets/Marketing_images/Eastwood.jpg';
-import imgFrontierMkt from '../assets/Marketing_images/Frontier.jpg';
-import imgGWA from '../assets/Marketing_images/GWA.jpg';
-import imgHaveli1 from '../assets/Marketing_images/Haveli 1.jpg';
-import imgHaveli2 from '../assets/Marketing_images/Haveli 2.jpg';
-import imgJkhanFirmMkt from '../assets/Marketing_images/Jkhan Firm.jpg';
-import imgLovelyMarbles1 from '../assets/Marketing_images/Lovely Marbles 1.jpg';
-import imgLovelyMarbles2 from '../assets/Marketing_images/Lovely Marbles 2.jpg';
-import imgShivMoksh from '../assets/Marketing_images/Shiv Moksh Icha Purti.jpg';
-import imgSong1 from '../assets/Marketing_images/Song 1.jpg';
-import imgTaruwar2 from '../assets/Marketing_images/Taruwar 2.jpg';
-import imgTaruwarKohli from '../assets/Marketing_images/Taruwar Kohli.jpg';
-import imgTyreBoutique from '../assets/Marketing_images/Tyre Boutique.jpg';
-import imgVelocity2 from '../assets/Marketing_images/Velocity 2.jpeg';
-import imgVelocity from '../assets/Marketing_images/Velocity.jpg';
-import imgXpeed from '../assets/Marketing_images/Xpeed.jpg';
-import imgZentree from '../assets/Marketing_images/Zentree.jpg';
+import imgAGI from '../assets/Marketing_images/AGI.webp';
+import imgEastwood2 from '../assets/Marketing_images/Eastwood 2.webp';
+import imgEastwood from '../assets/Marketing_images/Eastwood.webp';
+import imgFrontierMkt from '../assets/Marketing_images/Frontier.webp';
+import imgGWA from '../assets/Marketing_images/GWA.webp';
+import imgHaveli1 from '../assets/Marketing_images/Haveli 1.webp';
+import imgHaveli2 from '../assets/Marketing_images/Haveli 2.webp';
+import imgJkhanFirmMkt from '../assets/Marketing_images/Jkhan Firm.webp';
+import imgLovelyMarbles1 from '../assets/Marketing_images/Lovely Marbles 1.webp';
+import imgLovelyMarbles2 from '../assets/Marketing_images/Lovely Marbles 2.webp';
+import imgShivMoksh from '../assets/Marketing_images/Shiv Moksh Icha Purti.webp';
+import imgSong1 from '../assets/Marketing_images/Song 1.webp';
+import imgTaruwar2 from '../assets/Marketing_images/Taruwar 2.webp';
+import imgTaruwarKohli from '../assets/Marketing_images/Taruwar Kohli.webp';
+import imgTyreBoutique from '../assets/Marketing_images/Tyre Boutique.webp';
+import imgVelocity2 from '../assets/Marketing_images/Velocity 2.webp';
+import imgVelocity from '../assets/Marketing_images/Velocity.webp';
+import imgXpeed from '../assets/Marketing_images/Xpeed.webp';
+import imgZentree from '../assets/Marketing_images/Zentree.webp';
 
 import '../styles/Portfolio.css';
 
 // Expanded Project Data
 const itProjects = [
-    { id: 1, title: 'Level 59', category: 'Gaming/E-Sports', image: imgLevel59, desc: 'High-performance interactive platform for competitive gaming communities.', link: 'https://level59.de/' },
-    { id: 2, title: 'FYR Sport', category: 'Health & Fitness', image: imgFyrSport, desc: 'Dynamic e-commerce and tracking application for sports enthusiasts.', link: 'https://fyrsport.com/' },
-    { id: 3, title: 'ITDC Punjab', category: 'Government IT', image: imgItdcPunjab, desc: 'Scalable portal and digital infrastructure for state development.', link: 'https://itdcpunjab.com/' },
-    { id: 4, title: 'Saka India', category: 'Enterprise/B2B', image: imgSakaIndia, desc: 'Robust B2B platform streamlining operations and procurement.', link: 'https://www.sakaindia.in/' },
-    { id: 5, title: 'ECO NEO Shield', category: 'Eco/Sustainability', image: imgEcoNeoShield, desc: 'Innovative eco-tracking application for corporate sustainability programs.', link: 'https://esgsolutions.in/' },
-    { id: 6, title: 'EEA ULM', category: 'Education/Institutional', image: imgEeaUlm, desc: 'Comprehensive academic portal and administrative dashboard.', link: 'https://energieeffizienz-agentur.de/' },
-    { id: 7, title: 'Frontier Immigration', category: 'Legal Tech', image: imgFrontier, desc: 'Secure digital portal for visa processing and document management.', link: 'https://frontierinsightimmigration.com/' },
-    { id: 8, title: 'HairDao', category: 'Web3/Health', image: imgHairDao, desc: 'Decentralized autonomous organization interface for medical research.', link: 'https://www.hairdao.xyz/' },
-    { id: 9, title: 'Jkhan Firm', category: 'Legal/Corporate', image: imgJkhanFirm, desc: 'Professional corporate website with client case management.', link: 'https://jkhanfirm.com/' },
-    { id: 10, title: 'Kasim Arts', category: 'Creative/E-Commerce', image: imgKasimArts, desc: 'Visually stunning online gallery and art purchasing platform.', link: 'https://www.kasimarts.com/' },
-    { id: 11, title: 'Mass Nutrition', category: 'E-Commerce/Health', image: imgMassNutrition, desc: 'High-conversion nutritional supplement storefront.', link: 'https://massnutrition.in/' },
-    { id: 12, title: 'Old Walls', category: 'Real Estate/Heritage', image: imgOldWalls, desc: 'Interactive property viewing and historical heritage preservation platform.', link: 'https://oldwalls.in/' },
-    { id: 13, title: 'Slice N Spice Pizza', category: 'Food & Beverage', image: imgSliceNSpice, desc: 'Modern restaurant application with real-time delivery tracking.', link: 'https://slicenspicepizza.com/' },
-    { id: 14, title: 'Solar', category: 'Renewable Energy', image: imgSolar, desc: 'Energy consumption analytics and solar panel installation tracking.', link: 'https://solarwerkschwaben.de/' },
-    { id: 15, title: 'Solarstadt Ulm', category: 'Smart City/Energy', image: imgSolarstadtUlm, desc: 'City-wide digital integration of sustainable solar initiatives.', link: 'https://solarstadt-ulm.de/' },
-    { id: 16, title: 'Sonna Export', category: 'Logistics/B2B', image: imgSonnaExxport, desc: 'Global supply chain tracking and export management portal.', link: 'https://www.sonnaexxports.com/' },
-    { id: 17, title: 'The AD Auto', category: 'Automotive', image: imgTheAdAuto, desc: 'Digital showroom and automated vehicle inventory management.', link: 'https://theadauto.com/' },
-    { id: 18, title: 'Ulmer', category: 'Corporate Services', image: imgUlmer, desc: 'Streamlined corporate portal for efficient resource management.', link: 'https://ulmer-schanze.de/' },
+    { id: 1, title: 'HairDao', category: 'Web3/Health', image: imgHairDao, desc: 'Decentralized autonomous organization interface for medical research.', link: 'https://www.hairdao.xyz/' },
+    { id: 2, title: 'PBR — Photography by Rachna', category: 'Creative/Portfolio', image: imgPBR, desc: 'Luxury portrait and editorial photography portfolio crafted for fine-art visual storytelling.', link: 'https://www.photographybyrachna.com/' },
+    { id: 3, title: 'AKV Globals', category: 'Real Estate/Dubai', image: imgAKV, desc: 'Premier luxury real estate and Dubai off-plan property investment platform.', link: 'https://www.akvglobals.com/' },
+    { id: 4, title: 'Venezia Pizza', category: 'Food & Beverage/E-Commerce', image: imgVeneziaPizza, desc: 'Modern online ordering storefront and delivery platform for a German pizzeria.', link: 'https://www.veneziapizzas.de/' },
+    { id: 5, title: 'Saka India', category: 'Enterprise/B2B', image: imgSakaIndia, desc: 'Robust B2B platform streamlining operations and procurement.', link: 'https://www.sakaindia.in/' },
+    { id: 6, title: 'Frontier Immigration', category: 'Legal Tech', image: imgFrontier, desc: 'Secure digital portal for visa processing and document management.', link: 'https://frontierinsightimmigration.com/' },
+    { id: 7, title: 'Jkhan Firm', category: 'Legal/Corporate', image: imgJkhanFirm, desc: 'Professional corporate website with client case management.', link: 'https://jkhanfirm.com/' },
+    { id: 8, title: 'Solarstadt Ulm', category: 'Smart City/Energy', image: imgSolarstadtUlm, desc: 'City-wide digital integration of sustainable solar initiatives.', link: 'https://solarstadt-ulm.de/' },
+    { id: 9, title: 'Lochaber', category: 'PropTech/Consulting', image: imgLochaber, desc: 'AI-powered real estate advisory and land potential analysis platform.', link: 'https://lochaber.vercel.app/' },
+    { id: 10, title: 'FYR Sport', category: 'Health & Fitness', image: imgFyrSport, desc: 'Dynamic e-commerce and tracking application for sports enthusiasts.', link: 'https://fyrsport.com/' },
+    { id: 11, title: 'Level 59', category: 'Gaming/E-Sports', image: imgLevel59, desc: 'High-performance interactive platform for competitive gaming communities.', link: 'https://level59.de/' },
+    { id: 12, title: 'SGMEA', category: 'Association/Global Trade', image: imgSGMEA, desc: 'Official digital portal and member directory for The Sports Goods Manufacturer & Exporters Association.', link: 'https://www.sgmea.org/' },
+    { id: 13, title: 'KVS Universal Solutions', category: 'Logistics/Enterprise', image: imgKVS, desc: 'Global supply chain, freight logistics, and business support services platform.', link: 'https://www.kvsuniversalsolutions.com/' },
+    { id: 14, title: 'Lehner Haus', category: 'Real Estate/Architecture', image: imgLehnerHaus, desc: 'Sustainable multi-family residential development and property investment showcase.', link: 'https://lehner-haus.wolf-probst.de/' },
+    { id: 15, title: 'ITDC Punjab', category: 'Government IT', image: imgItdcPunjab, desc: 'Scalable portal and digital infrastructure for state development.', link: 'https://itdcpunjab.com/' },
+    { id: 16, title: 'ECO NEO Shield', category: 'Eco/Sustainability', image: imgEcoNeoShield, desc: 'Innovative eco-tracking application for corporate sustainability programs.', link: 'https://esgsolutions.in/' },
+    { id: 17, title: 'EEA ULM', category: 'Education/Institutional', image: imgEeaUlm, desc: 'Comprehensive academic portal and administrative dashboard.', link: 'https://energieeffizienz-agentur.de/' },
+    { id: 18, title: 'Kasim Arts', category: 'Creative/E-Commerce', image: imgKasimArts, desc: 'Visually stunning online gallery and art purchasing platform.', link: 'https://www.kasimarts.com/' },
+    { id: 19, title: 'Mass Nutrition', category: 'E-Commerce/Health', image: imgMassNutrition, desc: 'High-conversion nutritional supplement storefront.', link: 'https://massnutrition.in/' },
+    { id: 20, title: 'Old Walls', category: 'Real Estate/Heritage', image: imgOldWalls, desc: 'Interactive property viewing and historical heritage preservation platform.', link: 'https://oldwalls.in/' },
+    { id: 21, title: 'Slice N Spice Pizza', category: 'Food & Beverage', image: imgSliceNSpice, desc: 'Modern restaurant application with real-time delivery tracking.', link: 'https://slicenspicepizza.com/' },
+    { id: 22, title: 'Solar', category: 'Renewable Energy', image: imgSolar, desc: 'Energy consumption analytics and solar panel installation tracking.', link: 'https://solarwerkschwaben.de/' },
+    { id: 23, title: 'Sonna Export', category: 'Logistics/B2B', image: imgSonnaExxport, desc: 'Global supply chain tracking and export management portal.', link: 'https://www.sonnaexxports.com/' },
+    { id: 24, title: 'The AD Auto', category: 'Automotive', image: imgTheAdAuto, desc: 'Digital showroom and automated vehicle inventory management.', link: 'https://theadauto.com/' },
+    { id: 25, title: 'Ulmer', category: 'Corporate Services', image: imgUlmer, desc: 'Streamlined corporate portal for efficient resource management.', link: 'https://ulmer-schanze.de/' },
 ];
 
 
@@ -167,19 +181,23 @@ const ITPortfolio = ({ onBack }) => {
                     {itProjects.map(project => (
                         <div className="it-card" key={project.id}>
                             <div
+                                className="it-image-backdrop"
+                                style={{ backgroundImage: `url(${project.image})` }}
+                            />
+                            <div
                                 className="it-image"
                                 style={{
                                     backgroundImage: `url(${project.image})`,
-                                    backgroundSize: 'cover',
-                                    backgroundPosition: 'center'
+                                    backgroundSize: 'contain',
+                                    backgroundPosition: 'center',
+                                    backgroundRepeat: 'no-repeat'
                                 }}
-                            >
-                                <div className="it-overlay">
-                                    <div className="it-text-content">
-                                        <h3>{project.title}</h3>
-                                        <p>{project.desc}</p>
-                                        <a href={project.link || "#"} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm mt-4">Visit <ArrowUpRight size={14} /></a>
-                                    </div>
+                            />
+                            <div className="it-overlay">
+                                <div className="it-text-content">
+                                    <h3>{project.title}</h3>
+                                    <p>{project.desc}</p>
+                                    <a href={project.link || "#"} target="_blank" rel="noopener noreferrer" className="btn btn-primary btn-sm mt-4">Visit <ArrowUpRight size={14} /></a>
                                 </div>
                             </div>
                         </div>

@@ -1,8 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { Linkedin, Twitter, Instagram, Mail, Phone, MapPin } from 'lucide-react';
-import lightLogo from '../assets/logo-light.png';
-import darkLogo from '../assets/logo-dark.png';
+import lightLogo from '../assets/logo-light.webp';
+import darkLogo from '../assets/logo-dark.webp';
 import './Footer.css';
 
 const Footer = ({ theme }) => {

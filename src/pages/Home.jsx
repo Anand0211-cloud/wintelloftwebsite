@@ -5,10 +5,10 @@ import { ArrowRight, BarChart, Server, Zap, Shield, Users, Layers, ExternalLink,
 import TrustedBy from '../components/TrustedBy';
 import SEOHead from '../components/SEOHead';
 import { pageSEO, organizationSchema, websiteSchema, createBreadcrumbSchema, packagesFaqSchema } from '../seo/seoData';
-import heroBg from '../assets/hero_bg.png';
-import officeImg from '../assets/office_meeting.png';
-import hairDaoImg from '../assets/hairdao_preview.png';
-import level59Img from '../assets/level59_preview.png';
+import heroBg from '../assets/hero_bg.webp';
+import officeImg from '../assets/office_meeting.webp';
+import hairDaoImg from '../assets/hairdao_preview.webp';
+import level59Img from '../assets/level59_preview.webp';
 import '../styles/Home.css';
 
 const StatItem = ({ number, label, suffix = "", delay = 0 }) => {
@@ -209,7 +209,7 @@ const Home = () => {
                     {/* HairDao Work */}
                     <div className="work-card">
                         <div className="work-image-window">
-                            <img src={hairDaoImg} alt="HairDao" className="work-image" />
+                            <img src={hairDaoImg} alt="HairDao" className="work-image" loading="lazy" decoding="async" />
                             <div className="work-overlay">
                                 <a href="https://www.hairdao.xyz/" target="_blank" rel="noopener noreferrer" className="work-action-btn" style={{ textDecoration: 'none' }}>Visit <ArrowRight size={16} /></a>
                             </div>
@@ -228,7 +228,7 @@ const Home = () => {
                     {/* Level 59 Work */}
                     <div className="work-card">
                         <div className="work-image-window">
-                            <img src={level59Img} alt="Level 59" className="work-image" />
+                            <img src={level59Img} alt="Level 59" className="work-image" loading="lazy" decoding="async" />
                             <div className="work-overlay">
                                 <a href="https://level59.de/" target="_blank" rel="noopener noreferrer" className="work-action-btn" style={{ textDecoration: 'none' }}>Visit <ArrowRight size={16} /></a>
                             </div>

@@ -284,6 +284,8 @@ export const packagesFaqSchema = {
   ],
 };
 
+export const globalFaqSchema = packagesFaqSchema;
+
 // ============================================================
 // PER-PAGE SEO META CONFIGURATION
 // ============================================================

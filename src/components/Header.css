@@ -371,6 +371,23 @@
     padding-bottom: 0.5rem;
 }
 
+.mega-menu-column h3 a {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+    transition: opacity 0.2s;
+}
+
+.mega-menu-column h3 a:hover {
+    opacity: 0.85;
+}
+
+.mega-menu-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 1.25rem 0;
+}
+
 .mega-menu-column ul li {
     margin-bottom: 0.5rem;
     font-size: 0.9rem;
@@ -379,7 +396,15 @@
     cursor: pointer;
 }
 
+.mega-menu-column ul li a {
+    color: inherit;
+    text-decoration: none;
+    display: block;
+    width: 100%;
+    padding: 0.15rem 0;
+}
+
 .mega-menu-column ul li:hover {
-    color: var(--text-primary);
+    color: var(--color-accent);
     padding-left: 4px;
 }

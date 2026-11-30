@@ -1,16 +1,19 @@
-import React, { useState, useRef } from 'react';
+import React, { useRef } from 'react';
+import { useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import { Check, ArrowRight } from 'lucide-react';
 import '../styles/ServiceLayout.css';
 
 const ServiceLayout = ({ title, subtitle, tabs }) => {
-    const [activeTab, setActiveTab] = useState(tabs[0].id);
+    const [searchParams, setSearchParams] = useSearchParams();
     const contentRef = useRef(null);
 
-    const activeContent = tabs.find(t => t.id === activeTab);
+    const tabParam = searchParams.get('tab');
+    const activeTab = tabs.some(t => t.id === tabParam) ? tabParam : tabs[0].id;
+    const activeContent = tabs.find(t => t.id === activeTab) || tabs[0];
 
     const handleTabClick = (tabId) => {
-        setActiveTab(tabId);
+        setSearchParams({ tab: tabId }, { replace: true });
         // On mobile, scroll to content area so user sees the change
         if (window.innerWidth <= 768 && contentRef.current) {
             // Add a slight delay to allow the animation to start/content to update

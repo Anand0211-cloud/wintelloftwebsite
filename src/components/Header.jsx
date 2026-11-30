@@ -1,8 +1,8 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { ChevronDown, Sun, Moon, Menu, X } from 'lucide-react';
-import lightLogo from '../assets/logo-light.png';
-import darkLogo from '../assets/logo-dark.png';
+import lightLogo from '../assets/logo-light.webp';
+import darkLogo from '../assets/logo-dark.webp';
 import './Header.css';
 
 const Header = ({ theme, toggleTheme }) => {
@@ -56,36 +56,44 @@ const Header = ({ theme, toggleTheme }) => {
             onMouseEnter={() => setActiveDropdown('services')}
             onMouseLeave={() => setActiveDropdown(null)}
           >
-            <Link to="/services" className="nav-link">
+            <Link to="/services" className="nav-link" onClick={() => setActiveDropdown(null)}>
               Services <ChevronDown size={14} />
             </Link>
             {activeDropdown === 'services' && (
               <div className="mega-menu">
                 <div className="mega-menu-content">
                   <div className="mega-menu-column">
-                    <h3>Marketing & Multimedia</h3>
+                    <h3>
+                      <Link to="/services/marketing" onClick={() => setActiveDropdown(null)}>
+                        Marketing & Multimedia
+                      </Link>
+                    </h3>
                     <ul>
-                      <li>Digital Marketing</li>
-                      <li>Social Media Marketing</li>
-                      <li>Google & Meta Ads</li>
-                      <li>Advertisement Campaigns</li>
-                      <li>Infographics</li>
-                      <li>Photo & Video Shoot</li>
-                      <li>Editing Services</li>
+                      <li><Link to="/services/marketing?tab=digital" onClick={() => setActiveDropdown(null)}>Digital Marketing</Link></li>
+                      <li><Link to="/services/marketing?tab=social" onClick={() => setActiveDropdown(null)}>Social Media Marketing</Link></li>
+                      <li><Link to="/services/marketing?tab=ads" onClick={() => setActiveDropdown(null)}>Google & Meta Ads</Link></li>
+                      <li><Link to="/services/marketing?tab=campaigns" onClick={() => setActiveDropdown(null)}>Advertisement Campaigns</Link></li>
+                      <li><Link to="/services/marketing?tab=infographics" onClick={() => setActiveDropdown(null)}>Infographics</Link></li>
+                      <li><Link to="/services/marketing?tab=shoot" onClick={() => setActiveDropdown(null)}>Photo & Video Shoot</Link></li>
+                      <li><Link to="/services/marketing?tab=editing" onClick={() => setActiveDropdown(null)}>Editing Services</Link></li>
                     </ul>
-                    <Link to="/services/marketing" className="btn btn-outline btn-sm">View Services</Link>
+                    <Link to="/services/marketing" className="btn btn-outline btn-sm" onClick={() => setActiveDropdown(null)}>View Services</Link>
                   </div>
                   <div className="mega-menu-column">
-                    <h3>Information & Technology</h3>
+                    <h3>
+                      <Link to="/services/it" onClick={() => setActiveDropdown(null)}>
+                        Information & Technology
+                      </Link>
+                    </h3>
                     <ul>
-                      <li>Website & Web Apps</li>
-                      <li>Software & ERP</li>
-                      <li>E-Commerce</li>
-                      <li>AI Integration</li>
-                      <li>AI Chatbots</li>
-                      <li>Automation Solutions</li>
+                      <li><Link to="/services/it?tab=web" onClick={() => setActiveDropdown(null)}>Website & Web Apps</Link></li>
+                      <li><Link to="/services/it?tab=software" onClick={() => setActiveDropdown(null)}>Software & ERP</Link></li>
+                      <li><Link to="/services/it?tab=ecommerce" onClick={() => setActiveDropdown(null)}>E-Commerce</Link></li>
+                      <li><Link to="/services/it?tab=ai-integration" onClick={() => setActiveDropdown(null)}>AI Integration</Link></li>
+                      <li><Link to="/services/it?tab=ai-chatbots" onClick={() => setActiveDropdown(null)}>AI Chatbots</Link></li>
+                      <li><Link to="/services/it?tab=automation" onClick={() => setActiveDropdown(null)}>Automation Solutions</Link></li>
                     </ul>
-                    <Link to="/services/it" className="btn btn-outline btn-sm">View Services</Link>
+                    <Link to="/services/it" className="btn btn-outline btn-sm" onClick={() => setActiveDropdown(null)}>View Services</Link>
                   </div>
                 </div>
               </div>
